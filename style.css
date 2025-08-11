@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@400;700&display=swap');
+
+/* 2. TALAB: Fon rasmini to'g'ri joylashtirish */
+body {
+    font-family: 'Teko', sans-serif;
+    margin: 0;
+    color: #fff;
+    /* Fon rasmi */
+    background-image: url('https://coremission.net/wp-content/uploads/2021/04/counter-strike-global-offensive.jpg');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixd; /* Sahifa aylantirilganda fon qotib turadi */
+    background-color: #1a1a1a; /* Rasm yuklanmaganda ko'rinadigan rang */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* HEADER STILLARI */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+header .logo img {
+    height: 40px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.play-btn {
+    background-color: #007bff;
+    padding: 10px 20px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+
+.monthly-players, .lang-selector a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+/* O'YINCHILAR BO'LIMI */
+.section-title {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.section-title h2 {
+    background-color: #ffc107;
+    color: #000;
+    padding: 10px 40px;
+    border-radius: 10px;
+    font-size: 2rem;
+}
+
+.players-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.player-card {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.player-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* 1. TALAB: Box-shadow ishlatilishi */
+    box-shadow: 0 0 15px 3px rgba(255, 193, 7, 0.6);
+    transition: box-shadow 0.3s ease;
+}
+
+.player-name {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    color: #fff;
+    padding: 30px 15px 15px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 3. TALAB: Hover holatlari */
+.player-card:hover {
+    transform: scale(1.05);
+}
+
+.player-card:hover img {
+    box-shadow: 0 0 25px 8px rgba(255, 193, 7, 0.8);
+}
+
+
+/* INFORMATIONAL BO'LIM */
+.info-section {
+    margin-top: 80px;
+    padding-bottom: 50px;
+}
+
+.info-title {
+    text-align: center;
+    font-size: 3rem;
+    color: #ffc107;
+    margin-bottom: 40px;
+}
+
+.news-block {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 1px solid #333;
+}
+/* Ikkinchi blokda rasm va matn joyini almashtirish */
+.news-block.reverse {
+    flex-direction: row-reverse;
+}
+
+
+.news-image {
+    flex: 1;
+    position: relative;
+}
+
+.news-image img {
+    width: 100%;
+    display: block;
+}
+
+.image-caption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,0,0,0.7);
+    padding: 5px 15px;
+    font-size: 1.5rem;
+}
+
+.news-content {
+    flex: 1;
+}
+
+.news-content p {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.read-more-btn {
+    display: inline-block;
+    background-color: #ffc107;
+    color: #000;
+    padding: 10px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+/* 3. TALAB: Tugma uchun hover holati */
+.read-more-btn:hover {
+    background-color: #e0a800;
+}
+
+.top-bar {
+    width: 1300px;
+    padding: 12px 24px;
+    background-color: #f0c44c;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 300px;
+}
+
+/* --- 2-TALAB: Rasmning to'g'ri joylashuvi --- */
+.logo-container img {
+    height: 25px; 
+    display: block; 
+}
+
+
+.controls-container {
+    display: flex;
+    align-items: center;
+    gap: 16px; /* Panel va ikonka orasidagi masofa */
+}
+
+/* --- 1-TALAB: BoxShadow effekti --- */
+.toolbar {
+    background-color: #2D2D2D;
+    padding: 6px;
+    border-radius: 14px; /* Qirralarni yumaloqlash */
+    display: flex;
+    align-items: center;
+    gap: 4px; /* Ikonkalar orasidagi masofa */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25); /* Soya effekti */
+}
+
+.tool-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out; /* Silliq o'tish effekti */
+}
+
+.tool-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: #ffffff; /* Ikonka rangi - oq */
+}
+
+/* --- 3-TALAB: Hover holati --- */
+.tool-icon:not(.active):hover {
+    background-color: #4a4a4a; /* Sichqoncha borganda fon rangi */
+}
+
+/* Aktiv holatdagi ikonka */
+.tool-icon.active {
+    background-color: #4369e4; /* Ko'k fon */
+}
+
+/* Tashqi ikonka */
+.github-icon svg {
+    width: 32px;
+    height: 32px;
+    fill: #1e1e1e; /* Ikonka rangi - qora */
+    display: block;
+    transition: opacity 0.2s ease;
+}
+
+.github-icon:hover {
+    opacity: 0.7; /* Hover holatida shaffoflik */
+}
+.top-bar {
+    margin: 0px 30px 0px 0px;
+}
